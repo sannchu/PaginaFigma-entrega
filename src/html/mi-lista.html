@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MovieApp | Mi Lista</title>
-    <link rel="icon" type="image/svg+xml" href="media/img/logo-movieapp.svg">
-    <link rel="stylesheet" href="./css/custom.css">
+    <link rel="icon" type="image/svg+xml" href="../media/img/logo-movieapp.svg">
+    <link rel="stylesheet" href="../css/custom.css">
 </head>
 <body>
     <div class="movieapp-shell library-page">
@@ -55,8 +55,8 @@
         <main class="library-main container py-5">
             <div class="library-heading d-flex align-items-center gap-3 mb-4">
                 <h1>Mi Lista</h1>
-                <span class="library-count" data-library-count>3 películas</span>
-                <span class="library-count-mobile" data-library-count-mobile aria-hidden="true">3</span>
+                <span class="library-count" data-library-count>4 películas</span>
+                <span class="library-count-mobile" data-library-count-mobile aria-hidden="true">4</span>
             </div>
 
             <nav class="library-tabs library-tabs-desktop" aria-label="Filtrar películas guardadas">
@@ -76,7 +76,7 @@
             </div>
 
             <div class="library-layout row g-4">
-                <aside class="library-sidebar col-lg-3" aria-label="Opciones de Mi Lista">
+                <aside class="library-sidebar col-lg-3 " aria-label="Opciones de Mi Lista">
                     <section class="library-sidebar-section">
                         <h2>Categorías</h2>
                         <div class="library-category-list">
@@ -95,7 +95,7 @@
                     <section class="library-sidebar-section">
                         <h2>Estadísticas</h2>
                         <div class="library-statistics">
-                            <div><strong data-library-stat-count>3</strong><span>Guardadas</span></div>
+                            <div><strong data-library-stat-count>4</strong><span>Guardadas</span></div>
                             <div><strong>4.8</strong><span>Avg. Rating</span></div>
                         </div>
                     </section>
@@ -103,13 +103,16 @@
 
                 <section class="library-results col-lg-9" aria-label="Películas guardadas">
                     <div class="library-results-heading">
-                        <p data-library-results-count>Mostrando 3 de 3 películas</p>
+                        <p data-library-results-count>Mostrando 4 de 4 películas</p>
                     </div>
 
                     <div class="library-movie-grid row g-3" data-library-movies>
                         <div class="library-card-item col-6 col-md-4">
                             <article class="movie-card card h-100">
-                                <img class="movie-poster" src="media/img/superheroe-libelula.webp" alt="Ilustración para Spider-Man: No Way Home" loading="lazy">
+                                <picture>
+                                    <source type="image/webp" srcset="../media/img/superheroe-libelula-400.webp 400w, ../media/img/superheroe-libelula.webp 800w" sizes="(max-width: 768px) 50vw, 25vw">
+                                    <img class="movie-poster" src="../media/img/superheroe-libelula.jpg" alt="Ilustración para Spider-Man: No Way Home" width="800" height="1192" loading="lazy">
+                                </picture>
                                 <div class="movie-card-copy card-body">
                                     <h3>Spider-Man: No Way Home</h3>
                                     <p><span class="movie-rating" role="img" aria-label="Valoración 4,8 de 5">★ 4,8</span><span aria-hidden="true"> · </span>Acción</p>
@@ -118,7 +121,7 @@
                         </div>
                         <div class="library-card-item col-6 col-md-4">
                             <article class="movie-card card h-100">
-                                <img class="movie-poster" src="media/img/desierto-cristal.webp" alt="Ilustración para Dune: Parte dos" loading="lazy">
+                                <picture><source type="image/webp" srcset="../media/img/desierto-cristal-400.webp 400w, ../media/img/desierto-cristal.webp 800w" sizes="(max-width: 768px) 50vw, 25vw"><img class="movie-poster" src="../media/img/desierto-cristal.jpg" alt="Ilustración para Dune: Parte dos" width="800" height="1192" loading="lazy"></picture>
                                 <div class="movie-card-copy card-body">
                                     <h3>Dune: Parte dos</h3>
                                     <p><span class="movie-rating" role="img" aria-label="Valoración 4,8 de 5">★ 4,8</span><span aria-hidden="true"> · </span>Ciencia ficción</p>
@@ -127,9 +130,18 @@
                         </div>
                         <div class="library-card-item col-6 col-md-4">
                             <article class="movie-card card h-100">
-                                <img class="movie-poster" src="media/img/criaturas-emocion.webp" alt="Ilustración para Del revés 2" loading="lazy">
+                                <picture><source type="image/webp" srcset="../media/img/desierto-cristal-400.webp 400w, ../media/img/desierto-cristal.webp 800w" sizes="(max-width: 768px) 50vw, 25vw"><img class=" movie-poster" src="../media/img/criaturas-emocion.jpg" alt="Ilustración para Dune: Parte dos" width="800" height="1192" loading="lazy"></picture>
                                 <div class="movie-card-copy card-body">
                                     <h3>Del revés 2</h3>
+                                    <p><span class="movie-rating" role="img" aria-label="Valoración 4,8 de 5">★ 4,8</span><span aria-hidden="true"> · </span>Animación</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="library-card-item col-6 col-md-4">
+                            <article class="movie-card card h-100">
+                                <picture><source type="image/webp" srcset="../media/img/zorro-artes-marciales-400.webp 400w, ../media/img/zorro-artes-marciales.webp 800w" sizes="(max-width: 768px) 50vw, 25vw"><img class=" movie-poster" src="../media/img/zorro-artes-marciales.jpg" alt="Ilustración para Dune: Parte dos" width="800" height="1192" loading="lazy"></picture>
+                                <div class="movie-card-copy card-body">
+                                    <h3>Kung Fu Panda 4</h3>
                                     <p><span class="movie-rating" role="img" aria-label="Valoración 4,8 de 5">★ 4,8</span><span aria-hidden="true"> · </span>Animación</p>
                                 </div>
                             </article>
@@ -186,12 +198,12 @@
 
     <div class="movie-actions-menu" id="movie-actions-menu" role="menu" aria-label="Opciones de la película" hidden>
         <button type="button" role="menuitem" aria-disabled="true">Añadir a mi lista</button>
-        <button type="button" role="menuitem" aria-disabled="true">Ver información</button>
+        <button type="button" role="menuitem" data-menu-details>Ver detalles</button>
         <button type="button" role="menuitem" aria-disabled="true">Compartir</button>
     </div>
 
-    <script src="./js/bootstrap.bundle.min.js"></script>
-    <script src="./js/script.js"></script>
-    <script src="./js/movies.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/script.js"></script>
+    <script src="../js/movies.js"></script>
 </body>
 </html>

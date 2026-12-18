@@ -12201,10 +12201,32 @@ body {
   z-index: 2;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .featured-video {
-    display: none;
-  }
+.featured-playpause {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.55);
+  color: white;
+  cursor: pointer;
+}
+
+.featured-playpause:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.featured-playpause .icon-play, .featured-playpause.is-paused .icon-pause {
+  display: none;
+}
+
+.featured-playpause.is-paused .icon-play {
+  display: block;
 }
 
 .featured-copy {
@@ -12453,6 +12475,7 @@ select option:hover {
 .movie-poster {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 2/3;
   -o-object-fit: cover;
      object-fit: cover;
@@ -12618,6 +12641,14 @@ select option:hover {
   border: 1px solid var(--borde);
   border-radius: 0.75rem;
   background: var(--superficie);
+}
+
+.library-layout {
+  align-items: flex-start;
+}
+
+.library-sidebar {
+  align-self: flex-start;
 }
 
 .library-sidebar h2, .library-sidebar .h2 {
@@ -12791,6 +12822,22 @@ select option:hover {
   .movie-grid > .col {
     width: 160px;
     flex-basis: 160px;
+  }
+  /* Tarjetas más bajas en móvil: texto compacto y título limitado a 2 líneas. */
+  .movie-card-copy {
+    padding: 0.75rem;
+  }
+  .movie-title-row h3 {
+    display: -webkit-box;
+    overflow: hidden;
+    font-size: 0.9rem;
+    line-height: 1.2;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+  .movie-card-copy p {
+    padding-top: 0.4rem;
+    font-size: 0.8rem;
   }
   .library-sidebar {
     display: none;
@@ -13010,4 +13057,14 @@ select option:hover {
   flex: 0 0 2.5rem;
   border-radius: 0.5rem;
   background: var(--fondo);
+}
+#lienzo {
+  display: block;
+  max-width: 100%;
+}
+
+#multimedia video {
+  height: auto;
+  aspect-ratio: 16/9;
+  background: #000;
 }

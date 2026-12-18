@@ -14,6 +14,10 @@
   .section-heading { align-items: flex-start; }
   .section-actions { flex-wrap: wrap; justify-content: end; }
   .movie-grid > .col { width: 160px; flex-basis: 160px; }
+  /* Tarjetas más bajas en móvil: texto compacto y título limitado a 2 líneas. */
+  .movie-card-copy { padding: .75rem; }
+  .movie-title-row h3 { display: -webkit-box; overflow: hidden; font-size: .9rem; line-height: 1.2; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .movie-card-copy p { padding-top: .4rem; font-size: .8rem; }
   .library-sidebar { display: none; }
   .library-tabs-desktop { display: none; }
   .library-mobile-controls { display: block; }

@@ -64,9 +64,6 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     bootstrap.Modal.getOrCreateInstance(loginModal).hide();
-
-    // Efecto de sonido de entrada (si el navegador bloquea el audio, se ignora).
-    new Audio("media/audio/entrada.mp3").play().catch(() => {});
   });
 
   loginModal?.addEventListener("hidden.bs.modal", () => {
@@ -83,3 +80,25 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 });
+
+
+// Sonido de entrada: suena una vez por visita. Si el navegador bloquea el audio
+// hasta que el usuario interactúe, se reproduce con el primer clic o tecla.
+(() => {
+  try { if (sessionStorage.getItem("sonido-entrada")) return; } catch { /* sin almacenamiento: suena en cada página */ }
+  const audio = document.createElement("audio");
+  [["ogg", "audio/ogg"], ["mp3", "audio/mpeg"]].forEach(([ext, type]) => {
+    const source = document.createElement("source");
+    source.src = `../media/audio/entrada.${ext}`;
+    source.type = type;
+    audio.append(source);
+  });
+  const reproducir = () => audio.play().then(() => {
+    try { sessionStorage.setItem("sonido-entrada", "1"); } catch { /* se ignora */ }
+  });
+  reproducir().catch(() => {
+    const espera = new AbortController();
+    const alInteractuar = () => { espera.abort(); reproducir().catch(() => {}); };
+    ["click", "keydown"].forEach(tipo => addEventListener(tipo, alInteractuar, { signal: espera.signal }));
+  });
+})();

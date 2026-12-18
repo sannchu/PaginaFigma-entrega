@@ -1,33 +1,10 @@
-# Capturas de MovieApp
+# Capturas de pruebas
 
-Capturas de las tres vistas de la aplicación, realizadas con Microsoft Edge en modo oscuro. Las imágenes muestran la página completa con una ventana de 1440 × 900 píxeles para ordenador y de 390 × 844 píxeles para móvil.
+Capturas de MovieApp en distintos dispositivos y navegadores. El análisis completo está en [TESTING.md](../TESTING.md).
 
-## Explorador
-
-### Ordenador
-
-![Explorador en ordenador](capturas/index-ordenador.png)
-
-### Móvil
-
-![Explorador en móvil](capturas/index-movil.png)
-
-## Mi lista
-
-### Ordenador
-
-![Mi lista en ordenador](capturas/mi-lista-ordenador.png)
-
-### Móvil
-
-![Mi lista en móvil](capturas/mi-lista-movil.png)
-
-## Perfil
-
-### Ordenador
-
-![Perfil en ordenador](capturas/perfil-ordenador.png)
-
-### Móvil
-
-![Perfil en móvil](capturas/perfil-movil.png)
+| Captura | Dispositivo | Navegador | Vista |
+|---|---|---|---|
+| ![iPhone](capturas/chrome-iphone-index.jpg) | iPhone | Chrome | Explorador |
+| ![Android](capturas/chrome-android-perfil-audio.jpg) | Android | Chrome | Perfil (versión anterior, con reproductor de audio) |
+| ![Tablet](capturas/edge-tablet-index.png) | Tablet | Edge | Explorador |
+| ![Escritorio](capturas/edge-escritorio-index.png) | Escritorio | Edge | Explorador |

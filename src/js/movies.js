@@ -7,6 +7,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const menu = document.getElementById("movie-actions-menu");
   const featuredSave = document.querySelector("[data-featured-save]");
   let activeTrigger = null;
+  // Sonido al añadir a Mi lista (si el navegador bloquea el audio, se ignora).
+  const dropSound = new Audio("../media/audio/gota-de-agua.mp3");
+  const playDrop = () => { dropSound.currentTime = 0; dropSound.play().catch(() => {}); };
 
   function closeMenu(returnFocus = false) {
     menu.hidden = true;
@@ -38,8 +41,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const image = card.querySelector(".movie-poster");
     const poster = document.createElement("div");
     poster.className = "movie-poster-wrap";
-    image.before(poster);
-    poster.append(image);
+    // Se mueve el <picture> completo (si existe) para no perder las fuentes WebP.
+    const media = image.closest("picture") ?? image;
+    media.before(poster);
+    poster.append(media);
 
     const isNew = Boolean(card.closest("#nuevas"));
     if (isNew) {
@@ -61,6 +66,7 @@ document.addEventListener("DOMContentLoaded", () => {
     save.setAttribute("aria-label", `${initiallySaved ? "Quitar" : "Marcar"} ${titleText}`);
     save.addEventListener("click", () => {
       const checked = save.classList.toggle("is-saved");
+      if (checked) playDrop();
       save.innerHTML = checked ? savedIcon : addIcon;
       save.setAttribute("aria-pressed", String(checked));
       save.setAttribute("aria-label", `${checked ? "Desmarcar" : "Marcar"} ${titleText}`);
@@ -103,9 +109,80 @@ document.addEventListener("DOMContentLoaded", () => {
   featuredSave?.setAttribute("aria-pressed", "false");
   featuredSave?.addEventListener("click", () => {
     const checked = featuredSave.getAttribute("aria-pressed") !== "true";
+    if (checked) playDrop();
     featuredSave.setAttribute("aria-pressed", String(checked));
     featuredSave.textContent = checked ? "✓ En mi lista" : "+ Mi lista";
   });
+
+  // --- Botón play/pausa del vídeo de portada ---
+  const heroVideo = document.querySelector(".featured-video");
+  const heroToggle = document.querySelector("[data-featured-playpause]");
+  if (heroVideo && heroToggle) {
+    const sync = () => {
+      const playing = !heroVideo.paused;
+      heroToggle.classList.toggle("is-paused", !playing);
+      heroToggle.setAttribute("aria-label", playing ? "Pausar vídeo de portada" : "Reproducir vídeo de portada");
+    };
+    heroVideo.addEventListener("play", sync);
+    heroVideo.addEventListener("pause", sync);
+    heroToggle.addEventListener("click", () => {
+      if (heroVideo.paused) heroVideo.play().catch(() => {}); else heroVideo.pause();
+    });
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) heroVideo.pause();
+    else heroVideo.play().catch(() => {});
+    sync();
+  }
+
+  // --- Tráiler en ventana modal ---
+  const trailers = {
+    cars: { title: "Cars", file: "motos-carrera-720p", poster: "motos-portada" },
+    "spider-man: no way home": { title: "Spider-Man: No Way Home", file: "libelula-720p", poster: "superheroe-libelula" }
+  };
+  const modalEl = document.createElement("div");
+  modalEl.className = "modal fade trailer-modal";
+  modalEl.id = "trailerModal";
+  modalEl.tabIndex = -1;
+  modalEl.setAttribute("aria-labelledby", "trailerModalLabel");
+  modalEl.setAttribute("aria-hidden", "true");
+  modalEl.innerHTML = `<div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content">
+    <div class="modal-header"><h2 class="modal-title fs-5" id="trailerModalLabel">Tráiler</h2><button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+    <div class="modal-body"></div></div></div>`;
+  document.body.append(modalEl);
+  const modalBody = modalEl.querySelector(".modal-body");
+  const modalTitle = modalEl.querySelector(".modal-title");
+
+  function openTrailer(titleText) {
+    const data = trailers[titleText.trim().toLowerCase()];
+    modalTitle.textContent = data ? `Tráiler: ${data.title}` : titleText;
+    if (data) {
+      modalBody.innerHTML = `<video class="w-100 h-auto rounded" controls autoplay playsinline preload="metadata" poster="../media/img/${data.poster}.webp" width="1280" height="720">
+        <source src="../media/video/${data.file}.webm" type="video/webm">
+        <source src="../media/video/${data.file}.mp4" type="video/mp4">
+        <p>Tu navegador no reproduce vídeo.</p></video>`;
+    } else {
+      modalBody.innerHTML = "<p class=\"mb-0\">Esta película todavía no tiene tráiler disponible.</p>";
+    }
+    bootstrap.Modal.getOrCreateInstance(modalEl).show();
+  }
+  modalEl.addEventListener("hidden.bs.modal", () => { modalBody.innerHTML = ""; });
+
+  // Ficha de la película: póster y valoración/género de la propia tarjeta.
+  function openDetails(card) {
+    modalTitle.textContent = card.querySelector("h3").textContent;
+    modalBody.innerHTML = "<div class=\"row g-3 align-items-start\"><div class=\"col-5\"></div><div class=\"col-7\"><p class=\"fs-5 mb-0\"></p></div></div>";
+    modalBody.querySelector(".col-5").append(card.querySelector("picture").cloneNode(true));
+    modalBody.querySelector("p").innerHTML = card.querySelector(".movie-card-copy p").innerHTML;
+    bootstrap.Modal.getOrCreateInstance(modalEl).show();
+  }
+
+  document.querySelector("[data-featured-trailer]")?.addEventListener("click", () => openTrailer("Cars"));
+  const menuAction = (selector, action) => menu.querySelector(selector)?.addEventListener("click", () => {
+    const card = activeTrigger?.closest(".movie-card");
+    closeMenu();
+    if (card) action(card);
+  });
+  menuAction("[data-menu-details]", openDetails);
+  menuAction("[data-menu-trailer]", card => openTrailer(card.querySelector("h3").textContent));
 
   document.querySelectorAll(".movie-section").forEach(section => {
     const row = section.querySelector(".movie-grid");

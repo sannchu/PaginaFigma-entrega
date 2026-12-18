@@ -17,6 +17,8 @@ Generadas con IA en [Gemini](https://gemini.google.com/) (Nano Banana). No son C
 | `doble-accion.webp` | Generada con IA (Gemini), términos de Google |
 | `motos-portada.webp` | Generada con IA (Gemini), términos de Google |
 
+Cada imagen tiene además una versión `.jpg` (respaldo) y una `-400.webp` (móvil), derivadas de la misma ilustración y con la misma licencia. El vídeo tiene también una versión `.webm` derivada del `.mp4`. Cada audio tiene también una versión `.ogg` (Vorbis, mono, 64 kbps) derivada del `.mp3`, con la misma licencia.
+
 ## Logotipo
 
 | Archivo | Origen | Autor | Licencia |
@@ -28,6 +30,7 @@ Generadas con IA en [Gemini](https://gemini.google.com/) (Nano Banana). No son C
 | Archivo | Licencia |
 |---|---|
 | `motos-carrera-720p.mp4` | Generado con IA ([Gemini](https://gemini.google.com/), Omni Flash), [términos de Google](https://policies.google.com/terms) |
+| `libelula-720p.mp4` | Generado con IA ([Gemini](https://gemini.google.com/), Omni Flash), [términos de Google](https://policies.google.com/terms) |
 
 ## Audio
 
