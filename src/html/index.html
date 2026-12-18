@@ -31,6 +31,7 @@
                                 <button class="btn btn-danger" type="submit">Buscar</button>
                             </form>
                         </details>
+                        <button class="btn btn-outline-secondary sound-toggle" id="sound-toggle" type="button" aria-label="Silenciar los sonidos" title="Silenciar los sonidos" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg></button>
                         <button class="btn btn-outline-secondary theme-toggle" id="theme-toggle" type="button" aria-label="Cambiar al modo claro" aria-pressed="true">Modo claro</button>
                         <button class="btn btn-danger" type="button" data-bs-toggle="modal" data-bs-target="#loginModal" aria-label="Iniciar sesión"><span class="login-label">Iniciar sesión</span><svg class="login-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 21a7 7 0 0 1 14 0"/></svg></button>
                     </div>
@@ -138,7 +139,7 @@
                     <div class="row row-cols-2 row-cols-md-3 g-4 movie-grid" id="recommended-row" role="region" aria-label="Películas recomendadas" tabindex="0">
                         <div class="col">
                             <article class="movie-card card h-100">
-                                <picture><source type="image/webp" srcset="../media/img/superheroe-libelula-400.webp 400w, ../media/img/superheroe-libelula.webp 800w" sizes="(max-width: 768px) 50vw, 25vw"><img class="movie-poster" src="../media/img/superheroe-libelula.jpg" alt="Ilustración para Spider-Man: No Way Home" width="800" height="1192" loading="lazy"></picture>
+                                <picture><source type="image/webp" srcset="../media/img/superheroe-libelula-400.webp 1x, ../media/img/superheroe-libelula.webp 2x"><img class="movie-poster" src="../media/img/superheroe-libelula.jpg" alt="Ilustración para Spider-Man: No Way Home" width="800" height="1192" loading="lazy"></picture>
                                 <div class="movie-card-copy card-body">
                                     <h3>Spider-Man: No Way Home</h3>
                                     <p><span class="movie-rating" role="img" aria-label="Valoración 4,8 de 5">★ 4,8</span><span aria-hidden="true"> · </span>Acción</p>
@@ -148,7 +149,7 @@
                         <div class="col">
                             <article class="movie-card card h-100">
                                 <picture>
-                                    <source type="image/webp" srcset="../media/img/motos-portada-400.webp 400w, ../media/img/motos-portada.webp 1600w" sizes="(max-width: 768px) 50vw, 25vw">
+                                    <source type="image/webp" srcset="../media/img/motos-portada-400.webp 1x, ../media/img/motos-portada.webp 2x">
                                     <img class="movie-poster" src="../media/img/motos-portada.jpg" alt="Ilustración de dos motos de carreras para Cars" width="1600" height="893" loading="lazy">
                                 </picture>
                                 <div class="movie-card-copy card-body">
@@ -160,7 +161,7 @@
                         <div class="col">
                             <article class="movie-card card h-100">
                                 <picture>
-                                    <source type="image/webp" srcset="../media/img/desierto-cristal-400.webp 400w, ../media/img/desierto-cristal.webp 800w" sizes="(max-width: 768px) 50vw, 25vw">
+                                    <source type="image/webp" srcset="../media/img/desierto-cristal-400.webp 1x, ../media/img/desierto-cristal.webp 2x">
                                     <img class="movie-poster" src="../media/img/desierto-cristal.jpg" alt="Ilustración para Dune: Parte dos" width="800" height="1192" loading="lazy"></picture>
                                 <div class="movie-card-copy card-body">
                                     <h3>Dune: Parte dos</h3>
@@ -170,7 +171,7 @@
                         </div>
                         <div class="col">
                             <article class="movie-card card h-100">
-                                <picture><source type="image/webp" srcset="../media/img/criaturas-emocion-400.webp 400w, ../media/img/criaturas-emocion.webp 800w" sizes="(max-width: 768px) 50vw, 25vw"><img class="movie-poster" src="../media/img/criaturas-emocion.jpg" alt="Ilustración para Del revés 2" width="800" height="1192" loading="lazy"></picture>
+                                <picture><source type="image/webp" srcset="../media/img/criaturas-emocion-400.webp 1x, ../media/img/criaturas-emocion.webp 2x"><img class="movie-poster" src="../media/img/criaturas-emocion.jpg" alt="Ilustración para Del revés 2" width="800" height="1192" loading="lazy"></picture>
                                 <div class="movie-card-copy card-body">
                                     <h3>Del revés 2</h3>
                                     <p><span class="movie-rating" role="img" aria-label="Valoración 4,8 de 5">★ 4,8</span><span aria-hidden="true"> · </span>Animación</p>
@@ -179,24 +180,24 @@
                         </div>
                         <div class="col">
                             <article class="movie-card card h-100">
-                                <picture><source type="image/webp" srcset="../media/img/mundo-pastel-400.webp 400w, ../media/img/mundo-pastel.webp 800w" sizes="(max-width: 768px) 50vw, 25vw"><img class="movie-poster" src="../media/img/mundo-pastel.jpg" alt="Ilustración para Barbie" width="800" height="1192" loading="lazy"></picture>
+                                <picture><source type="image/webp" srcset="../media/img/mundo-pastel-400.webp 1x, ../media/img/mundo-pastel.webp 2x"><img class="movie-poster" src="../media/img/mundo-pastel.jpg" alt="Ilustración para Barbie" width="800" height="1192" loading="lazy"></picture>
                                 <div class="movie-card-copy card-body"><h3>Barbie</h3><p><span class="movie-rating" role="img" aria-label="Valoración 4,6 de 5">★ 4,6</span><span aria-hidden="true"> · </span>Aventura</p></div>
                             </article>
                         </div>
                         <div class="col">
                             <article class="movie-card card h-100">
-                                <picture><source type="image/webp" srcset="../media/img/drama-cientifico-400.webp 400w, ../media/img/drama-cientifico.webp 800w" sizes="(max-width: 768px) 50vw, 25vw"><img class="movie-poster" src="../media/img/drama-cientifico.jpg" alt="Ilustración para Oppenheimer" width="800" height="1192" loading="lazy"></picture>
+                                <picture><source type="image/webp" srcset="../media/img/drama-cientifico-400.webp 1x, ../media/img/drama-cientifico.webp 2x"><img class="movie-poster" src="../media/img/drama-cientifico.jpg" alt="Ilustración para Oppenheimer" width="800" height="1192" loading="lazy"></picture>
                                 <div class="movie-card-copy card-body"><h3>Oppenheimer</h3><p><span class="movie-rating" role="img" aria-label="Valoración 4,8 de 5">★ 4,8</span><span aria-hidden="true"> · </span>Drama</p></div>
                             </article>
                         </div>
                         <div class="col">
                             <article class="movie-card card h-100">
-                                <picture><source type="image/webp" srcset="../media/img/detective-noche-400.webp 400w, ../media/img/detective-noche.webp 800w" sizes="(max-width: 768px) 50vw, 25vw"><img class="movie-poster" src="../media/img/detective-noche.jpg" alt="Ilustración para The Batman" width="800" height="1192" loading="lazy"></picture>
+                                <picture><source type="image/webp" srcset="../media/img/detective-noche-400.webp 1x, ../media/img/detective-noche.webp 2x"><img class="movie-poster" src="../media/img/detective-noche.jpg" alt="Ilustración para The Batman" width="800" height="1192" loading="lazy"></picture>
                                 <div class="movie-card-copy card-body"><h3>The Batman</h3><p><span class="movie-rating" role="img" aria-label="Valoración 4,5 de 5">★ 4,5</span><span aria-hidden="true"> · </span>Acción</p></div>
                             </article>
                         </div>
-                        <div class="col"><article class="movie-card card h-100"><picture><source type="image/webp" srcset="../media/img/zorro-artes-marciales-400.webp 400w, ../media/img/zorro-artes-marciales.webp 800w" sizes="(max-width: 768px) 50vw, 25vw"><img class="movie-poster" src="../media/img/zorro-artes-marciales.jpg" alt="Ilustración para Kung Fu Panda 4" width="800" height="1192" loading="lazy"></picture><div class="movie-card-copy card-body"><h3>Kung Fu Panda 4</h3><p><span class="movie-rating" role="img" aria-label="Valoración 4,3 de 5">★ 4,3</span><span aria-hidden="true"> · </span>Animación</p></div></article></div>
-                        <div class="col"><article class="movie-card card h-100"><picture><source type="image/webp" srcset="../media/img/colosos-400.webp 400w, ../media/img/colosos.webp 800w" sizes="(max-width: 768px) 50vw, 25vw"><img class="movie-poster" src="../media/img/colosos.jpg" alt="Ilustración para Godzilla y Kong: El nuevo imperio" width="800" height="1192" loading="lazy"></picture><div class="movie-card-copy card-body"><h3>Godzilla y Kong: El nuevo imperio</h3><p><span class="movie-rating" role="img" aria-label="Valoración 4,2 de 5">★ 4,2</span><span aria-hidden="true"> · </span>Ciencia ficción</p></div></article></div>
+                        <div class="col"><article class="movie-card card h-100"><picture><source type="image/webp" srcset="../media/img/zorro-artes-marciales-400.webp 1x, ../media/img/zorro-artes-marciales.webp 2x"><img class="movie-poster" src="../media/img/zorro-artes-marciales.jpg" alt="Ilustración para Kung Fu Panda 4" width="800" height="1192" loading="lazy"></picture><div class="movie-card-copy card-body"><h3>Kung Fu Panda 4</h3><p><span class="movie-rating" role="img" aria-label="Valoración 4,3 de 5">★ 4,3</span><span aria-hidden="true"> · </span>Animación</p></div></article></div>
+                        <div class="col"><article class="movie-card card h-100"><picture><source type="image/webp" srcset="../media/img/colosos-400.webp 1x, ../media/img/colosos.webp 2x"><img class="movie-poster" src="../media/img/colosos.jpg" alt="Ilustración para Godzilla y Kong: El nuevo imperio" width="800" height="1192" loading="lazy"></picture><div class="movie-card-copy card-body"><h3>Godzilla y Kong: El nuevo imperio</h3><p><span class="movie-rating" role="img" aria-label="Valoración 4,2 de 5">★ 4,2</span><span aria-hidden="true"> · </span>Ciencia ficción</p></div></article></div>
                     </div>
                 </section>
 
@@ -212,7 +213,7 @@
                     <div class="row row-cols-2 row-cols-md-3 g-4 movie-grid" id="new-row" role="region" aria-label="Nuevas películas" tabindex="0">
                         <div class="col">
                             <article class="movie-card card h-100">
-                                <picture><source type="image/webp" srcset="../media/img/mundo-pastel-400.webp 400w, ../media/img/mundo-pastel.webp 800w" sizes="(max-width: 768px) 50vw, 25vw"><img class="movie-poster" src="../media/img/mundo-pastel.jpg" alt="Ilustración para Barbie" width="800" height="1192" loading="lazy"></picture>
+                                <picture><source type="image/webp" srcset="../media/img/mundo-pastel-400.webp 1x, ../media/img/mundo-pastel.webp 2x"><img class="movie-poster" src="../media/img/mundo-pastel.jpg" alt="Ilustración para Barbie" width="800" height="1192" loading="lazy"></picture>
                                 <div class="movie-card-copy card-body">
                                     <h3>Barbie</h3>
                                     <p><span class="movie-rating" role="img" aria-label="Valoración 4,6 de 5">★ 4,6</span><span aria-hidden="true"> · </span>Aventura</p>
@@ -221,7 +222,7 @@
                         </div>
                         <div class="col">
                             <article class="movie-card card h-100">
-                                <picture><source type="image/webp" srcset="../media/img/drama-cientifico-400.webp 400w, ../media/img/drama-cientifico.webp 800w" sizes="(max-width: 768px) 50vw, 25vw"><img class="movie-poster" src="../media/img/drama-cientifico.jpg" alt="Ilustración para Oppenheimer" width="800" height="1192" loading="lazy"></picture>
+                                <picture><source type="image/webp" srcset="../media/img/drama-cientifico-400.webp 1x, ../media/img/drama-cientifico.webp 2x"><img class="movie-poster" src="../media/img/drama-cientifico.jpg" alt="Ilustración para Oppenheimer" width="800" height="1192" loading="lazy"></picture>
                                 <div class="movie-card-copy card-body">
                                     <h3>Oppenheimer</h3>
                                     <p><span class="movie-rating" role="img" aria-label="Valoración 4,8 de 5">★ 4,8</span><span aria-hidden="true"> · </span>Drama</p>
@@ -230,7 +231,7 @@
                         </div>
                         <div class="col">
                             <article class="movie-card card h-100">
-                                <picture><source type="image/webp" srcset="../media/img/colosos-400.webp 400w, ../media/img/colosos.webp 800w" sizes="(max-width: 768px) 50vw, 25vw"><img class="movie-poster" src="../media/img/colosos.jpg" alt="Ilustración para Godzilla y Kong: El nuevo imperio" width="800" height="1192" loading="lazy"></picture>
+                                <picture><source type="image/webp" srcset="../media/img/colosos-400.webp 1x, ../media/img/colosos.webp 2x"><img class="movie-poster" src="../media/img/colosos.jpg" alt="Ilustración para Godzilla y Kong: El nuevo imperio" width="800" height="1192" loading="lazy"></picture>
                                 <div class="movie-card-copy card-body">
                                     <h3>Godzilla y Kong: El nuevo imperio</h3>
                                     <p><span class="movie-rating" role="img" aria-label="Valoración 4,2 de 5">★ 4,2</span><span aria-hidden="true"> · </span>Ciencia ficción</p>
@@ -239,24 +240,24 @@
                         </div>
                         <div class="col">
                             <article class="movie-card card h-100">
-                                <picture><source type="image/webp" srcset="../media/img/zorro-artes-marciales-400.webp 400w, ../media/img/zorro-artes-marciales.webp 800w" sizes="(max-width: 768px) 50vw, 25vw"><img class="movie-poster" src="../media/img/zorro-artes-marciales.jpg" alt="Ilustración para Kung Fu Panda 4" width="800" height="1192" loading="lazy"></picture>
+                                <picture><source type="image/webp" srcset="../media/img/zorro-artes-marciales-400.webp 1x, ../media/img/zorro-artes-marciales.webp 2x"><img class="movie-poster" src="../media/img/zorro-artes-marciales.jpg" alt="Ilustración para Kung Fu Panda 4" width="800" height="1192" loading="lazy"></picture>
                                 <div class="movie-card-copy card-body"><h3>Kung Fu Panda 4</h3><p><span class="movie-rating" role="img" aria-label="Valoración 4,3 de 5">★ 4,3</span><span aria-hidden="true"> · </span>Animación</p></div>
                             </article>
                         </div>
                         <div class="col">
                             <article class="movie-card card h-100">
-                                <picture><source type="image/webp" srcset="../media/img/doble-accion-400.webp 400w, ../media/img/doble-accion.webp 800w" sizes="(max-width: 768px) 50vw, 25vw"><img class="movie-poster" src="../media/img/doble-accion.jpg" alt="Ilustración para El especialista" width="800" height="1192" loading="lazy"></picture>
+                                <picture><source type="image/webp" srcset="../media/img/doble-accion-400.webp 1x, ../media/img/doble-accion.webp 2x"><img class="movie-poster" src="../media/img/doble-accion.jpg" alt="Ilustración para El especialista" width="800" height="1192" loading="lazy"></picture>
                                 <div class="movie-card-copy card-body"><h3>El especialista</h3><p><span class="movie-rating" role="img" aria-label="Valoración 4,1 de 5">★ 4,1</span><span aria-hidden="true"> · </span>Acción</p></div>
                             </article>
                         </div>
                         <div class="col">
                             <article class="movie-card card h-100">
-                                <picture><source type="image/webp" srcset="../media/img/desierto-cristal-400.webp 400w, ../media/img/desierto-cristal.webp 800w" sizes="(max-width: 768px) 50vw, 25vw"><img class="movie-poster" src="../media/img/desierto-cristal.jpg" alt="Ilustración para Dune: Parte dos" width="800" height="1192" loading="lazy"></picture>
+                                <picture><source type="image/webp" srcset="../media/img/desierto-cristal-400.webp 1x, ../media/img/desierto-cristal.webp 2x"><img class="movie-poster" src="../media/img/desierto-cristal.jpg" alt="Ilustración para Dune: Parte dos" width="800" height="1192" loading="lazy"></picture>
                                 <div class="movie-card-copy card-body"><h3>Dune: Parte dos</h3><p><span class="movie-rating" role="img" aria-label="Valoración 4,8 de 5">★ 4,8</span><span aria-hidden="true"> · </span>Ciencia ficción</p></div>
                             </article>
                         </div>
-                        <div class="col"><article class="movie-card card h-100"><picture><source type="image/webp" srcset="../media/img/detective-noche-400.webp 400w, ../media/img/detective-noche.webp 800w" sizes="(max-width: 768px) 50vw, 25vw"><img class="movie-poster" src="../media/img/detective-noche.jpg" alt="Ilustración para The Batman" width="800" height="1192" loading="lazy"></picture><div class="movie-card-copy card-body"><h3>The Batman</h3><p><span class="movie-rating" role="img" aria-label="Valoración 4,5 de 5">★ 4,5</span><span aria-hidden="true"> · </span>Acción</p></div></article></div>
-                        <div class="col"><article class="movie-card card h-100"><picture><source type="image/webp" srcset="../media/img/superheroe-libelula-400.webp 400w, ../media/img/superheroe-libelula.webp 800w" sizes="(max-width: 768px) 50vw, 25vw"><img class="movie-poster" src="../media/img/superheroe-libelula.jpg" alt="Ilustración para Spider-Man: No Way Home" width="800" height="1192" loading="lazy"></picture><div class="movie-card-copy card-body"><h3>Spider-Man: No Way Home</h3><p><span class="movie-rating" role="img" aria-label="Valoración 4,8 de 5">★ 4,8</span><span aria-hidden="true"> · </span>Acción</p></div></article></div>
+                        <div class="col"><article class="movie-card card h-100"><picture><source type="image/webp" srcset="../media/img/detective-noche-400.webp 1x, ../media/img/detective-noche.webp 2x"><img class="movie-poster" src="../media/img/detective-noche.jpg" alt="Ilustración para The Batman" width="800" height="1192" loading="lazy"></picture><div class="movie-card-copy card-body"><h3>The Batman</h3><p><span class="movie-rating" role="img" aria-label="Valoración 4,5 de 5">★ 4,5</span><span aria-hidden="true"> · </span>Acción</p></div></article></div>
+                        <div class="col"><article class="movie-card card h-100"><picture><source type="image/webp" srcset="../media/img/superheroe-libelula-400.webp 1x, ../media/img/superheroe-libelula.webp 2x"><img class="movie-poster" src="../media/img/superheroe-libelula.jpg" alt="Ilustración para Spider-Man: No Way Home" width="800" height="1192" loading="lazy"></picture><div class="movie-card-copy card-body"><h3>Spider-Man: No Way Home</h3><p><span class="movie-rating" role="img" aria-label="Valoración 4,8 de 5">★ 4,8</span><span aria-hidden="true"> · </span>Acción</p></div></article></div>
                     </div>
                 </section>
 
@@ -318,6 +319,18 @@
     </div>
 
 
+    <!-- Sonido de entrada: OGG por defecto y MP3 de respaldo (lo reproduce js/script.js) -->
+    <audio id="audio-entrada" preload="auto">
+        <source src="../media/audio/entrada.ogg" type="audio/ogg">
+        <source src="../media/audio/entrada.mp3" type="audio/mpeg">
+        Tu navegador no admite el elemento de audio.
+    </audio>
+    <!-- Sonido al añadir a Mi lista: MP3 por defecto y OGG de respaldo (lo reproduce js/movies.js) -->
+    <audio id="audio-gota" preload="auto">
+        <source src="../media/audio/gota-de-agua.mp3" type="audio/mpeg">
+        <source src="../media/audio/gota-de-agua.ogg" type="audio/ogg">
+        Tu navegador no admite el elemento de audio.
+    </audio>
     <script src="../js/bootstrap.bundle.min.js"></script>
     <script src="../js/script.js"></script>
     <script src="../js/movies.js"></script>

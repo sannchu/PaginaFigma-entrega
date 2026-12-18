@@ -8,8 +8,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const featuredSave = document.querySelector("[data-featured-save]");
   let activeTrigger = null;
   // Sonido al añadir a Mi lista (si el navegador bloquea el audio, se ignora).
-  const dropSound = new Audio("../media/audio/gota-de-agua.mp3");
-  const playDrop = () => { dropSound.currentTime = 0; dropSound.play().catch(() => {}); };
+  // <audio id="audio-gota"> del HTML: MP3 por defecto y OGG de respaldo.
+  const dropSound = document.getElementById("audio-gota");
+  if (dropSound) sonidoApp.registrar(dropSound);
+  const playDrop = () => { if (!dropSound) return; dropSound.currentTime = 0; dropSound.play().catch(() => {}); };
 
   function closeMenu(returnFocus = false) {
     menu.hidden = true;
@@ -159,6 +161,7 @@ document.addEventListener("DOMContentLoaded", () => {
         <source src="../media/video/${data.file}.webm" type="video/webm">
         <source src="../media/video/${data.file}.mp4" type="video/mp4">
         <p>Tu navegador no reproduce vídeo.</p></video>`;
+      sonidoApp.registrar(modalBody.querySelector("video"));
     } else {
       modalBody.innerHTML = "<p class=\"mb-0\">Esta película todavía no tiene tráiler disponible.</p>";
     }

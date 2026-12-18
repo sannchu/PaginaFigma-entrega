@@ -15,10 +15,10 @@
 .header-search[open] summary::after { content: "×"; font-size: 1.6rem; line-height: 1; }
 .header-search-panel { position: absolute; z-index: 10; top: calc(100% + .75rem); right: 0; width: min(24rem, 100%); display: flex; align-items: center; gap: .5rem; padding: .75rem; border: 1px solid var(--borde); border-radius: .5rem; background: var(--superficie); box-shadow: 0 .5rem 1rem #0003; }
 .header-search-panel input { min-width: 0; flex: 1; }
-.header-search summary:hover, .theme-toggle:hover { background: var(--fondo); color: var(--marca); }
-.theme-toggle { display: inline-flex; align-items: center; justify-content: center; border: 0; }
-.theme-toggle svg { display: block; }
-.theme-toggle svg, .login-icon { width: 1.25rem; height: 1.25rem; }
+.header-search summary:hover, .theme-toggle:hover, .sound-toggle:hover { background: var(--fondo); color: var(--marca); }
+.theme-toggle, .sound-toggle { display: inline-flex; align-items: center; justify-content: center; border: 0; }
+.theme-toggle svg, .sound-toggle svg { display: block; }
+.theme-toggle svg, .sound-toggle svg, .login-icon { width: 1.25rem; height: 1.25rem; }
 .login-icon { display: none; }
 .menu-icon::before { content: "☰"; }
 @media (min-width: 992px) {

@@ -22,7 +22,7 @@ PaginaFigma/
 ├── TESTING.md                 # Reporte de pruebas multidispositivo y multinavegador
 ├── docs/
 │   ├── CAPTURAS.md            # Índice de las capturas de pruebas
-│   └── capturas/              # Capturas en móvil, tablet y escritorio
+│   └── capturas/              # Capturas en móvil y escritorio y sondeo en Chrome, Edge, Brave y Firefox
 └── .vscode/settings.json      # Configuración de Live Sass Compiler
 ```
 
@@ -35,7 +35,7 @@ Abre `src/html/index.html` en un navegador, mejor con Live Server para entrar en
 - El menú de navegación se adapta a móvil y utiliza el componente de Bootstrap.
 - El botón de tema alterna entre claro y oscuro y guarda la preferencia en el navegador.
 - El formulario de inicio de sesión valida el correo y una contraseña de al menos ocho caracteres. Al introducir datos válidos y pulsar **Continuar**, se cierra el modal.
-- Los carruseles y las acciones visuales de las tarjetas utilizan `js/movies.js`. El buscador y los filtros son visuales; el marcado de tarjetas no se guarda ni se sincroniza entre páginas. Los ajustes de Perfil y sus metricas al igual que Mi lista, usan datos mock
+- Los carruseles y las acciones visuales de las tarjetas utilizan `js/movies.js`. El buscador y los filtros son visuales; el marcado de tarjetas no se guarda ni se sincroniza entre páginas. El botón del altavoz de la cabecera silencia o activa a la vez todos los sonidos (entrada, gota y tráilers) y recuerda la elección. Los ajustes de Perfil y sus metricas al igual que Mi lista, usan datos mock
 
 ## Recursos multimedia
 

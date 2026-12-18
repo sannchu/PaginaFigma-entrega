@@ -25,3 +25,9 @@
 .profile-setting-icon { color: var(--marca); }
 .profile-setting-copy { flex: 1; }
 .profile-setting-chevron { border: 0; }
+.profile-music-card { margin-top: 1rem; overflow: hidden; border: 1px solid var(--borde); border-radius: .75rem; background: var(--superficie); }
+.profile-music-toggle { border-bottom: 0; }
+.profile-music-toggle .profile-setting-chevron svg { transition: transform .2s; }
+.profile-music-toggle[aria-expanded="true"] .profile-setting-chevron svg { transform: rotate(90deg); }
+.profile-music-body { padding: 0 1.25rem 1.25rem; }
+.profile-music-player { display: block; width: 100%; height: 3.25rem; }

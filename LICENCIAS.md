@@ -38,6 +38,7 @@ Cada imagen tiene además una versión `.jpg` (respaldo) y una `-400.webp` (móv
 |---|---|---|---|
 | `entrada.mp3` | Freesound, sonido 880742: [*Sci-Fi Heavy Cannon Blast - Spaceship Artillery SFX*](https://freesound.org/people/TommasoMotteran/sounds/880742/) | [TommasoMotteran](https://freesound.org/people/TommasoMotteran/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) (requiere atribución). Cambios: recortado de 11,95 s a 4,5 s, fade in de 0,15 s y fade out de 1,5 s, normalizado a −1 dB y exportado a MP3 mono de 64 kbps |
 | `gota-de-agua.mp3` | Freesound, sonido 188642: [`drip.wav`](https://freesound.org/people/Nightflame/sounds/188642/) | [Nightflame](https://freesound.org/people/Nightflame/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) (dominio público) |
+| `musica-perfil.mp3` y `musica-perfil.ogg` | Archivo descargado `bombinsound-advertising-presentation-version-7-beat-way-up-601198.mp3` (original en `media-bruto/audio/musica-perfil-original.mp3`). **Falta indicar la página de origen** | Bombinsound (según el nombre del archivo; **por confirmar**) | **Por confirmar** según la web de descarga. Cambios: fundido de entrada de 3 s y de salida de 4 s, y exportado a MP3 y OGG estéreo de 128 kbps |
 
 ## Resumen de licencias
 

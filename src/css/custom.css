@@ -12128,23 +12128,23 @@ body {
   flex: 1;
 }
 
-.header-search summary:hover, .theme-toggle:hover {
+.header-search summary:hover, .theme-toggle:hover, .sound-toggle:hover {
   background: var(--fondo);
   color: var(--marca);
 }
 
-.theme-toggle {
+.theme-toggle, .sound-toggle {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   border: 0;
 }
 
-.theme-toggle svg {
+.theme-toggle svg, .sound-toggle svg {
   display: block;
 }
 
-.theme-toggle svg, .login-icon {
+.theme-toggle svg, .sound-toggle svg, .login-icon {
   width: 1.25rem;
   height: 1.25rem;
 }
@@ -13067,4 +13067,34 @@ select option:hover {
   height: auto;
   aspect-ratio: 16/9;
   background: #000;
+}
+
+.profile-music-card {
+  margin-top: 1rem;
+  overflow: hidden;
+  border: 1px solid var(--borde);
+  border-radius: 0.75rem;
+  background: var(--superficie);
+}
+
+.profile-music-toggle {
+  border-bottom: 0;
+}
+
+.profile-music-toggle .profile-setting-chevron svg {
+  transition: transform 0.2s;
+}
+
+.profile-music-toggle[aria-expanded=true] .profile-setting-chevron svg {
+  transform: rotate(90deg);
+}
+
+.profile-music-body {
+  padding: 0 1.25rem 1.25rem;
+}
+
+.profile-music-player {
+  display: block;
+  width: 100%;
+  height: 3.25rem;
 }
