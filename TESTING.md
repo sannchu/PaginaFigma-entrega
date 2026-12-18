@@ -12,14 +12,21 @@ Pruebas de MovieApp con Live Server, simulando dispositivos en las DevTools y ab
 | Sonido de entrada | Nada más entrar en la web, una vez por visita (`js/script.js`) | `<audio>` con `<source>` `.ogg` y `.mp3` |
 | Sonido de gota | Al pulsar «+ Mi lista» o el «+» de una tarjeta (`js/movies.js`) | `gota-de-agua.mp3` |
 
-## 2. Capturas en distintos dispositivos y navegadores
+## 2. Capturas de las tres vistas, en escritorio y en móvil
 
-| Captura | Dispositivo | Navegador | Qué demuestra |
-|---|---|---|---|
-| ![iPhone](docs/capturas/chrome-iphone-index.jpg) | iPhone | Chrome | Portada con el vídeo, pósters y botones adaptados a móvil |
-| ![Android](docs/capturas/chrome-android-perfil-audio.jpg) | Android | Chrome | Vista de Perfil en Android (capturada con una versión anterior, que incluía un reproductor de audio) |
-| ![Tablet](docs/capturas/edge-tablet-index.png) | Tablet | Edge | Portada y fila de pósters con el vídeo en marcha |
-| ![Escritorio](docs/capturas/edge-escritorio-index.png) | Escritorio | Edge | Cabecera completa, portada y carrusel |
+Las capturas se hicieron en Edge 159 con la emulación de dispositivo de las DevTools, con el servidor local: escritorio a 1440×900 y móvil a 390×844 (Pixel 8, escala ×2). Cada captura empieza arriba del todo, así que se ve **primero el encabezado** (logo, navegación, búsqueda, tema y acceso a perfil) y **debajo el contenido** de la página.
+
+| Vista | Escritorio (1440×900) | Móvil (390×844) |
+|---|---|---|
+| Explorador (`index.html`) | ![Explorador en escritorio](docs/capturas/escritorio-index.png) | ![Explorador en móvil](docs/capturas/movil-index.png) |
+| Mi lista (`mi-lista.html`) | ![Mi lista en escritorio](docs/capturas/escritorio-mi-lista.png) | ![Mi lista en móvil](docs/capturas/movil-mi-lista.png) |
+| Perfil (`perfil.html`) | ![Perfil en escritorio](docs/capturas/escritorio-perfil.png) | ![Perfil en móvil](docs/capturas/movil-perfil.png) |
+
+| Vista | Qué demuestra |
+|---|---|
+| Explorador | Encabezado, portada con el vídeo (botón de pausa en móvil), buscador, filtros y fila de pósters adaptados a cada ancho |
+| Mi lista | Encabezado, título con contador, pestañas y tarjetas; en escritorio con panel lateral de categorías y en móvil en dos columnas |
+| Perfil | Encabezado completo y debajo la tarjeta del usuario y los ajustes de cuenta; en móvil, a una sola columna |
 
 ## 3. Comprobaciones de carga (Chrome 156, servidor local)
 
@@ -34,7 +41,8 @@ Pruebas de MovieApp con Live Server, simulando dispositivos en las DevTools y ab
 
 ## 4. Resultado
 
-- Las imágenes, el vídeo y el audio cargan sin errores en Chrome y Edge, en móvil, tablet y escritorio.
+- Las imágenes, el vídeo y el audio cargan sin errores en Chrome y Edge, en móvil y escritorio.
 - Los formatos de respaldo (`.jpg`, `.mp4`, `.mp3`) cubren los navegadores que no leen WebP, WebM u OGG.
 - Si el navegador bloquea la reproducción automática, el sonido de entrada suena con el primer clic o tecla, sin romper la página.
+- Las tres vistas muestran el encabezado y el contenido tanto en escritorio como en móvil.
 - Pendiente: una captura en Firefox para tener un navegador que no sea Chromium.

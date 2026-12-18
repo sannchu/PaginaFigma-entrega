@@ -1,10 +1,9 @@
 # Capturas de pruebas
 
-Capturas de MovieApp en distintos dispositivos y navegadores. El análisis completo está en [TESTING.md](../TESTING.md).
+Capturas de MovieApp en escritorio (1440×900) y móvil (390×844), con el encabezado arriba y el contenido debajo. El análisis completo está en [TESTING.md](../TESTING.md).
 
-| Captura | Dispositivo | Navegador | Vista |
-|---|---|---|---|
-| ![iPhone](capturas/chrome-iphone-index.jpg) | iPhone | Chrome | Explorador |
-| ![Android](capturas/chrome-android-perfil-audio.jpg) | Android | Chrome | Perfil (versión anterior, con reproductor de audio) |
-| ![Tablet](capturas/edge-tablet-index.png) | Tablet | Edge | Explorador |
-| ![Escritorio](capturas/edge-escritorio-index.png) | Escritorio | Edge | Explorador |
+| Vista | Escritorio | Móvil |
+|---|---|---|
+| Explorador | ![Explorador en escritorio](capturas/escritorio-index.png) | ![Explorador en móvil](capturas/movil-index.png) |
+| Mi lista | ![Mi lista en escritorio](capturas/escritorio-mi-lista.png) | ![Mi lista en móvil](capturas/movil-mi-lista.png) |
+| Perfil | ![Perfil en escritorio](capturas/escritorio-perfil.png) | ![Perfil en móvil](capturas/movil-perfil.png) |
